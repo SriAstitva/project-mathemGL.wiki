@@ -16,9 +16,9 @@ Animations include as follows:
 ## Description: 
 ### Graphical proofs of standard limits:
 
-- lim┬(x→0)⁡〖(sin x)/x〗= 1 
-- lim┬(x→0)⁡cos⁡x = 1
-- lim┬(x→0)⁡〖tan⁡x/x〗= 1
+- lim┬(x→0)⁡〖(sin x)/x 〗= 1 
+- lim┬(x→0)〖(⁡cos⁡ x) 〗= 1
+- lim┬(x→0)⁡〖(tan⁡ x)/x 〗= 1
 
 ### Locus of Conic Sections:
 **Circle:** Circle is the locus of all the points at equidistant from a given fixed point, Center.
